@@ -90,5 +90,3 @@ src/
 - This project currently targets WAV input rather than compressed formats like MP3.
 - Playback loops when the audio reaches the end.
 - `cargo build` succeeds on the current codebase. There is an existing upstream future-incompatibility warning from `noise v0.7.0` through the dependency tree.
-
-![Example](images/image.png)
